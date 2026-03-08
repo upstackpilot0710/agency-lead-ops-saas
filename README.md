@@ -1,6 +1,11 @@
-# BlueReach Agency Management Dashboard
+# Agency Lead Operations SaaS
 
-A white-label, multi-tenant SaaS platform for lead generation agencies to manage clients, campaigns, leads, and email infrastructure. Integrates with [Instantly.ai](https://instantly.ai), [Smartlead](https://smartlead.ai), and [HubSpot](https://hubspot.com). Billing powered by [Stripe](https://stripe.com). Built with Next.js, Supabase, and TypeScript.
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Next.js](https://img.shields.io/badge/Next.js-16-black)](https://nextjs.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-blue)](https://www.typescriptlang.org/)
+[![Supabase](https://img.shields.io/badge/Supabase-Latest-green)](https://supabase.com/)
+
+A comprehensive, white-label SaaS platform designed specifically for lead generation agencies. Manage multiple clients, campaigns, and leads with seamless integrations to Instantly.ai, Smartlead, and HubSpot. Features multi-tenant architecture, real-time analytics, infrastructure monitoring, and automated billing through Stripe. Built with Next.js 16, Supabase, and TypeScript for enterprise-grade performance and scalability.
 
 ## Table of Contents
 
@@ -28,7 +33,7 @@ A white-label, multi-tenant SaaS platform for lead generation agencies to manage
 
 ## Overview
 
-BlueReach is a multi-tenant agency management platform designed for cold email outreach agencies. Each agency owner signs up, selects a plan, and gets their own fully isolated workspace. A platform admin can oversee all agencies via impersonation.
+Agency Lead Operations SaaS is a multi-tenant agency management platform designed for cold email outreach agencies. Each agency owner signs up, selects a plan, and gets their own fully isolated workspace. A platform admin can oversee all agencies via impersonation.
 
 - **Admin Portal**: Full control over clients, campaigns, leads, analytics, infrastructure, and settings
 - **Client Portal**: Role-restricted dashboard for clients to view campaigns, manage lead workflows, and track results
@@ -313,20 +318,23 @@ Complete data isolation between agency owners
 
 ### Prerequisites
 
-- Node.js 18+
-- npm or yarn
-- Supabase account (with Google and/or Microsoft OAuth configured)
-- Stripe account (for billing — optional in development)
-- Instantly.ai account with API access (optional)
-- Smartlead account with API access (optional)
-- Resend account for email notifications (optional)
+Before you begin, ensure you have the following installed:
+
+- **Node.js** 18+ ([Download](https://nodejs.org/))
+- **npm** or **yarn** package manager
+- **Git** for version control
+
+You'll also need accounts with the following services:
+- **Supabase** account ([supabase.com](https://supabase.com))
+- **Stripe** account for billing ([stripe.com](https://stripe.com))
+- **Resend** account for email notifications ([resend.com](https://resend.com))
 
 ### Installation
 
 ```bash
 # Clone the repository
-git clone https://github.com/Toagan/BlueReach-Agency-Management-SAAS.git
-cd BlueReach-Agency-Management-SAAS
+git clone https://github.com/upstackpilot0710/agency-lead-ops-saas.git
+cd agency-lead-ops-saas
 
 # Install dependencies
 npm install
@@ -1290,7 +1298,7 @@ Implementation uses an httpOnly cookie (`x-view-as-owner`) with 8-hour expiry, r
 
 ## SEO
 
-Blue Reach includes comprehensive SEO out of the box for all marketing pages.
+Agency Lead Operations SaaS includes comprehensive SEO out of the box for all marketing pages.
 
 ### Metadata
 
@@ -1302,7 +1310,7 @@ Every marketing page exports its own `metadata` object with:
 
 The root layout (`layout.tsx`) defines:
 - `metadataBase` for resolving relative URLs
-- `title.template` (`%s | Blue Reach`) for consistent page titles
+- `title.template` (`%s | Agency Lead Operations`) for consistent page titles
 - 12 long-tail keywords targeting outbound agency search terms
 - Robots directives allowing Google to index with max image/snippet previews
 
@@ -1343,7 +1351,7 @@ Primary terms the pages are optimized for:
 
 ```bash
 # Build the image
-docker build -t bluereach-dashboard .
+docker build -t agency-lead-ops-saas .
 
 # Run with Docker Compose
 docker-compose up -d
@@ -1674,6 +1682,8 @@ src/
 
 ## Contributing
 
+We welcome contributions! Please see our [Contributing Guide](CONTRIBUTING.md) for details.
+
 1. Fork the repository
 2. Create a feature branch (`git checkout -b feature/amazing-feature`)
 3. Commit your changes (`git commit -m 'Add amazing feature'`)
@@ -1684,10 +1694,10 @@ src/
 
 ## License
 
-This project is proprietary software. All rights reserved.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ---
 
 ## Support
 
-For support, please contact the development team or open an issue on GitHub.
+For questions, bug reports, or feature requests, please open an issue on [GitHub](https://github.com/upstackpilot0710/agency-lead-ops-saas/issues).
